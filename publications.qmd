@@ -3,7 +3,7 @@ title: "Publications"
 ---
 
 ### Approximating the effect of inputs and cortical geometry on wave propagation in neural fields
-PhD Thesis (2025)
+[PhD Thesis](https://www.proquest.com/docview/3244651732?pq-origsite=gscholar&fromopenview=true&sourcetype=Dissertations%20&%20Theses) (2025)
 
 My doctoral research focused on neural-field equations. These are
 integro-differential equations (similar to PDEs) that are useful for modeling
@@ -27,7 +27,7 @@ on a realistic cortical surface.
 ![Cortical Simulation](https://raw.githubusercontent.com/shawsa/neural-fields-rbf/main/readme_images/cortex_figure.png)
 
 ### Radial Basis Function Techniques for Neural Field Models on Surfaces
-[ArXiv](https://arxiv.org/abs/2504.13379) (2025) (submitted to SISC)
+[SIAM Journal on Scientific Computing](https://doi.org/10.1137/25M1753784) (2026)
 
 We present a numerical framework for solving neural field equations on surfaces
 using Radial Basis Function (RBF) interpolation and quadrature. Neural field
@@ -50,7 +50,7 @@ illustrating the method's ability to capture complex wave propagation patterns.
 ![Interpolatory Projector](https://raw.githubusercontent.com/shawsa/shawsa.github.io/refs/heads/master/_old-cns/presentations/20250509_defense/media/presentation_projection_interp.gif)
 
 ### Representing stimulus motion with waves in adaptive neural fields
-[Journal of Computational Neuroscience](https://link.springer.com/article/10.1007/s10827-024-00869-z)(2024)
+[Journal of Computational Neuroscience](https://link.springer.com/article/10.1007/s10827-024-00869-z) (2024)
 
 Traveling waves of neural activity emerge in cortical networks both spontaneously
 and in response to stimuli. The spatio-temporal structure of waves can indicate

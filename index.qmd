@@ -1,17 +1,13 @@
 ---
-title: "Sage Shaw - Mathematician / Data scientist"
+title: "Sage Shaw - Applied Mathematician"
 ---
 
 <img src="./media/headshot_sage.png" width="35%" hspace="20" align="right">
 
-# Open to work!
+# Postdoctoral Associate
 
-I'm looking for a Data Scientist position.
-Take a look at [my resume](resume.qmd) to see if I would be a good fit
-for your company or organization.
-If you're interested in hiring me, [send me an email](mailto:sage.b.shaw@gmail.com)!
-
-
+I'm now a Postdoctoral Associate at the University of Minnesota working in the
+[Handy Research Group](https://handy.math.umn.edu/) under professor Greg Handy.
 
 # My package [odeiter](https://shawsa.github.io/odeiter) now has documentation
 

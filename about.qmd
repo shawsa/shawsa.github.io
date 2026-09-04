@@ -1,10 +1,10 @@
 ---
-title: "Sage Shaw - Mathematician / Data Scientist"
+title: "Sage Shaw - Applied Mathematician"
 ---
 
 <img src="./media/headshot_sage.png" width="50%" hspace="20" align="left">
 
-I am an applied mathematician turned data scientist with a strong background in
-mathematics and a passion for computer programming.
-I like to teach, I love to learn, and I strive to improve the lives of the
-people around me.
+I am an applied mathematician with research interests in computational
+neuroscience and numerical analysis. 
+I love to teach, I love to learn, and I strive to improve the
+lives of the people around me.
