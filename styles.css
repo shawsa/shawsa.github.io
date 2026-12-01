@@ -1,1 +1,7 @@
 /* css styles */
+
+.bi.bi-orcid::before {
+    font-family: "Academicons" !important;
+	font-weight: normal !important;
+    content: "\e9d9";
+}
